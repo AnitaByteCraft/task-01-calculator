@@ -12,7 +12,7 @@ Built as part of **Elevate Labs Internship Task 01**.
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/task-01-calculator.git
+   git clone https://github.com/AnitaByteCraft/task-01-calculator.git
    cd task-01-calculator
 
 # Run the script:
